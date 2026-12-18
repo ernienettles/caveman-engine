@@ -1,5 +1,5 @@
 *{box-sizing:border-box}
-:root{--hot:#ffa35e;--line:#ffffff23;--dim:#b1b5ba;background:#0c0d10;color:#faf8f2;font:16px/1.55 Arial,Helvetica,sans-serif;scroll-behavior:smooth;color-scheme:dark}
+:root{--hot:#f8ad60;--line:#ffffff23;--dim:#b1b5ba;background:#100f0d;color:#faf8f2;font:16px/1.55 Arial,Helvetica,sans-serif;scroll-behavior:smooth;color-scheme:dark}
 body,h1,h2,h3,p,blockquote{margin:0}
 .wrap{width:min(86%,1320px);margin:auto}
 a,button{color:inherit;text-decoration:none}
@@ -14,19 +14,19 @@ header{position:absolute;width:100%;z-index:2;background:linear-gradient(#06080b
 .brand{font-size:24px;font-weight:700;letter-spacing:-1.2px;gap:9px}
 nav{gap:38px;font-size:15px;text-shadow:0 1px 6px #000}
 .status,.footnote,small,.label,.coord,.legend,.meter{font:12px/1.5 'Courier New',monospace}
-.status{padding:6px 12px;background:#0c0d10be;border:1px solid #ffffff38;border-radius:30px}
+.status{padding:6px 12px;background:#100f0dbe;border:1px solid #ffffff38;border-radius:30px}
 i{display:inline-block;width:7px;height:7px;background:var(--hot);border-radius:100%;margin-right:9px;box-shadow:0 0 10px #ff7526}
 .hero{position:relative;isolation:isolate;display:flex;min-height:clamp(750px,95svh,1050px);background:#08090a;overflow:hidden}
 .land,.hero:after,.sparks{position:absolute;inset:0;width:100%;height:100%;z-index:-2;object-fit:cover;object-position:60% 45%}
-.hero:after{content:"";z-index:-1;background:linear-gradient(90deg,#05080be8,transparent 64%),linear-gradient(transparent 69%,#0c0d10)}
-.sparks{z-index:0;inset:48% auto auto 72%;width:3px;height:3px;border-radius:50%;pointer-events:none;box-shadow:0 0 6px 1px #ffab4d,35px 14px 2px #ffbc71,95px 45px 4px 1px orange,-57px 25px 3px 1px #ffa35e,175px -55px 3px #ffd990,100px 80px 3px 1px orange,-117px 70px 4px 1px #ffa35e;animation:float 4.8s ease-out both}
+.hero:after{content:"";z-index:-1;background:linear-gradient(90deg,#05080be8,transparent 64%),linear-gradient(transparent 69%,#100f0d)}
+.sparks{z-index:0;inset:48% auto auto 72%;width:3px;height:3px;border-radius:50%;pointer-events:none;box-shadow:0 0 6px 1px #ffab4d,35px 14px 2px #ffbc71,95px 45px 4px 1px orange,-57px 25px 3px 1px #f8ad60,175px -55px 3px #ffd990,100px 80px 3px 1px orange,-117px 70px 4px 1px #f8ad60;animation:float 4.8s ease-out both}
 @keyframes float{from{transform:translate(-50px,110px);opacity:0}30%{opacity:1}to{transform:translate(10px,-100px);opacity:0}}
 .pitch{padding:145px 0 106px}
 .label,small,.footnote{text-transform:uppercase;letter-spacing:1.6px;font-weight:bold}
 .label{color:var(--hot);display:flex;align-items:center;gap:14px}
 .label:before{content:"";width:38px;height:2px;background:currentColor}
 h1,h2,h3{letter-spacing:-.061em;line-height:1.01}
-h1{font-size:clamp(60px,6.85vw,108px);margin:26px 0}
+h1{font-size:clamp(42px,5.5vw,88px);margin:26px 0}
 p{color:var(--dim);line-height:1.6}
 .pitch p{max-width:435px;font-size:clamp(17px,1.32vw,21px);color:#d1d3d4;text-wrap:pretty}
 .cta{margin-top:32px;display:inline-flex;align-items:center;justify-content:space-between;gap:36px;background:var(--hot);color:#1a1109;border-radius:5px;padding:15px 22px;font-weight:bold}
@@ -71,10 +71,10 @@ footer .brand{color:white;font-size:19px}
 .wrap{width:89%}.bar{height:68px}.brand{font-size:20px;gap:6px}.brand img{width:29px}
 .status{display:none}nav{gap:17px;font-size:14px}
 .hero{display:block;min-height:0}.land{height:clamp(350px,96vw,510px);object-position:84% 50%}
-.hero:after{background:linear-gradient(#08090a66,transparent 17%,#0c0d10 98%);height:clamp(350px,96vw,510px)}
-.hero{background:#0c0d10}
+.hero:after{background:linear-gradient(#08090a66,transparent 17%,#100f0d 98%);height:clamp(350px,96vw,510px)}
+.hero{background:#100f0d}
 .pitch{padding:clamp(280px,74vw,390px) 0 42px}.pitch p{max-width:420px;font-size:16px}
-h1{font-size:min(12.6vw,70px);margin:18px 0}
+h1{font-size:min(11.4vw,70px);margin:18px 0}
 .footnote{display:none}.label{font-size:11px}
 .work,.team{padding:52px 0}.work>p{font-size:16px}
 .editor,.roles{display:block;margin-top:30px}
@@ -97,3 +97,5 @@ footer{flex-wrap:wrap;gap:16px}footer span{width:100%;order:3}
   .viewport canvas{animation-name:hover-layer;animation-duration:6s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
   @keyframes hover-layer{50%{transform:translateY(calc(var(--offset,0%) - 1%))}}
 }
+
+@media(max-width:520px){.bar .brand{font-size:18px;letter-spacing:-.8px}.bar nav a:last-child{display:none}.toolbar span{margin-left:auto}}

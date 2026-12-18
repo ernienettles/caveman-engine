@@ -1,6 +1,6 @@
-# InvEngine website
+# Caveman Engine website
 
-Public marketing site for InvEngine and its proposed editor, Forge. Static HTML, CSS, vanilla JavaScript and local SVG. No build step.
+Public marketing site for Caveman Engine and its proposed creative studio, Cave Art. Static HTML, CSS, vanilla JavaScript and local SVG. No build step.
 
 ## Local preview
 
