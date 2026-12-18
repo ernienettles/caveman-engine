@@ -2,9 +2,9 @@ const steps = [...document.querySelectorAll('.tabs button')];
 const view = document.querySelector('.viewport');
 const action = document.querySelector('#advance');
 const stages = [
-  ['Set the boundaries','Only the lighting layer can change. The scene agent will place two guide lights and a second agent will check the route.', 'Preview changes','Original'],
-  ['Scene artist · 2 additions','Two amber lights now mark the foot of the stairs. The original pair still frames the gate. No stonework has moved.', 'Run checks','Proposed lighting'],
-  ['Playtester · Checks passed','Both guide lights sit outside the walking path. The stairs and gate match the original scene. Undo to compare the two versions.', 'Undo changes','Verified lighting']
+  ['Set the boundaries','The scene artist can adjust the two lanterns. The playtester will check that the route stays clear.', 'Preview changes','Original'],
+  ['Scene artist · 2 lanterns lit','Warm light spills across the steps and reaches the inside of the arch. Both lanterns stay on their original posts.', 'Run checks','Proposed lighting'],
+  ['Playtester · Checks passed','The path is clear. The stairs, gate and lantern posts match the original scene. Undo to compare the lighting.', 'Undo changes','Verified lighting']
 ];
 function select(index) {
   const [title, detail, label, state] = stages[index];

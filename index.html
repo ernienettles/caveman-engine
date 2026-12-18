@@ -6,12 +6,12 @@
 <title>InvEngine Forge — Invent worlds. Engineer possibilities.</title>
 <meta name="description" content="Explore the vision for InvEngine Forge, a game editor where you direct specialist AI agents and review their changes in one place.">
 <meta name="theme-color" content="#0c0d10">
-<link rel="icon" href="favicon.svg?v=cf01a9924c"><link rel="stylesheet" href="style.css?v=eeb987c62d"><script defer src="forge.js?v=2c816c7da6"></script>
+<link rel="icon" href="favicon.svg?v=f15f597a9c"><link rel="stylesheet" href="style.css?v=d0001dbca0"><script defer src="scene.js?v=4274ff3edf"></script><script defer src="forge.js?v=9f1ed71dd8"></script>
 </head>
 <body id="top">
 <a href="#workflow" class="skip">Skip to walkthrough</a>
 <header><div class="wrap bar">
-<a class="brand" href="#top"><img src="assets/mark.svg" width="37" height="37" alt="">InvEngine</a>
+<a class="brand" href="#top"><img src="favicon.svg?v=f15f597a9c" width="37" height="37" alt="">InvEngine</a>
 <nav><a href="#workflow">Forge</a><a href="#team">The team</a></nav>
 <span class="status"><i></i>Early development</span>
 </div></header>
@@ -32,26 +32,28 @@
 <h2>Take the director’s seat.</h2>
 <p>Try a scene change in this simulated Forge workspace. No live agents or credits are involved.</p>
 <div class="editor">
-<div class="toolbar"><strong><img width="22" height="22" src="assets/mark.svg" alt=""> Forge</strong><span>Worlds &nbsp; / &nbsp; The Threshold</span><small>Scene preview</small></div>
+<div class="toolbar"><strong><img width="22" height="22" src="favicon.svg?v=f15f597a9c" alt=""> Forge</strong><span>Worlds &nbsp; / &nbsp; The Threshold</span><small>Scene preview</small></div>
 <div class="viewport">
-<img src="scene.svg" alt="Layered terrain model showing the stone gate and two lanterns on its approach.">
-<div class="lights" aria-hidden="true"></div>
+<canvas class="base lower" width="1200" height="1200" aria-hidden="true"></canvas>
+<canvas class="base middle" width="1200" height="1200" aria-hidden="true"></canvas>
+<canvas width="1200" height="1200" role="img" aria-label="Stone stairs between two lantern posts leading to an arched gate."></canvas>
+<canvas class="exposure" width="1200" height="1200" aria-hidden="true"></canvas>
 <span class="coord">+ &nbsp; Isometric</span><span class="legend">Original</span>
 </div>
 <div class="panel">
 <div class="tabs" role="group" aria-label="Workflow stage">
 <button aria-pressed="true">Direct</button><button aria-pressed="false">Preview</button><button aria-pressed="false">Verify</button>
 </div>
-<blockquote>“Light the path to the gate. Keep the stairs and stonework as they are.”</blockquote>
+<blockquote>“Use the two lanterns to light the stairs up to the gate. Leave the stonework alone.”</blockquote>
 <div aria-live="polite" id="result">
 <h3>Set the boundaries</h3>
-<p>Only the lighting layer can change. The scene agent will place two guide lights and a second agent will check the route.</p>
+<p>The scene artist can adjust the two lanterns. The playtester will check that the route stays clear.</p>
 </div>
 <div class="meter"><span>Example budget</span><strong>$0.20 max</strong></div>
 <button class="cta" id="advance">Preview changes <b>→</b></button>
 </div>
 </div>
-<noscript>This illustration shows the original scene. Enable JavaScript to preview two guide lights, review the checks and undo the change.</noscript>
+<noscript>Enable JavaScript to try the lantern preview.</noscript>
 </section>
 <section id="team" class="wrap team">
 <div class="label">The Forge team</div><h2>One brief, three specialists.</h2>
@@ -61,5 +63,5 @@
 <article><small>03 / Review</small><h3>Playtester</h3><p>Checks the result against your brief. In this example, the player still needs a clear path to the gate.</p></article>
 </div>
 </section></main>
-<footer class="wrap"><a class="brand" href="#top"><img src="assets/mark.svg" width="28" height="28" alt="">InvEngine</a><span>Forge is in early development.</span><a href="#top">Back to top ↑</a></footer>
+<footer class="wrap"><a class="brand" href="#top"><img src="favicon.svg?v=f15f597a9c" width="28" height="28" alt="">InvEngine</a><span>Forge is in early development.</span><a href="#top">Back to top ↑</a></footer>
 </body></html>

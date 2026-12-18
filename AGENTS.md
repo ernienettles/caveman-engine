@@ -24,5 +24,5 @@ Use semantic HTML, plain CSS, minimal vanilla JS and original local SVG files. U
 
 ## Published direction, revision 2
 
-The approved redesign supersedes the original page composition above. Use the cinematic threshold.png gateway as the full-width hero. Keep scene.svg as the interactive editor model with its two proposed lights. Preserve the Direct, Preview, Verify and Undo flow, visible concept labels, local assets and relative URLs. The artwork is illustrative and the checks are simulated. Do not claim the engine rendered the artwork. Test the root and project paths, including a 320px screen.
+The approved redesign supersedes the original page composition above. Use the cinematic threshold.png gateway as the full-width hero. Use scene.js for the floating stone layers and relight the two existing lanterns. Use the original favicon.svg throughout. Preserve the Direct, Preview, Verify and Undo flow, visible concept labels, local assets and relative URLs. The artwork is illustrative and the checks are simulated. Do not claim the engine rendered the artwork. Test the root and project paths, including a 320px screen.
 When CSS, JS or the favicon changes, update its index.html version query to the first ten lowercase SHA-256 digits of the new file. Test the bare Pages URL with a returning browser.

@@ -42,13 +42,9 @@ h2{font-size:clamp(38px,4.6vw,70px);margin:22px 0}
 .toolbar strong{gap:7px;color:white;font-size:16px}
 .toolbar small{margin-left:auto;font-size:10px}
 .viewport{position:relative;display:grid;place-items:center;background:radial-gradient(#414248 1px,transparent 1px) 50% 50% / 22px 22px,#0f1114;container-type:inline-size}
-.viewport img{width:100%;max-width:590px}
+.viewport canvas{width:100%;max-width:590px}
 .coord,.legend{position:absolute;bottom:16px;color:var(--dim);left:18px}
 .legend{left:auto;right:18px;color:var(--hot)}
-.lights{position:absolute;width:min(100%,590px);aspect-ratio:1;opacity:0;transition:opacity .4s}
-.lit .lights{opacity:1}
-.lights:before,.lights:after{content:"";position:absolute;top:47%;left:32%;width:1.4%;height:2.6%;background:#fff6b7;border:1px solid orange;box-shadow:0 0 12px 5px #ff9b2d,0 0 35px 17px #ff84188c,0 10px #703c1d}
-.lights:after{left:45%;top:54%}
 .panel{padding:clamp(20px,3vw,48px);border-left:1px solid var(--line)}
 .tabs{border-bottom:1px solid var(--line);gap:8px}
 .tabs button{flex:1;padding:12px 0;color:var(--dim);font-weight:600;font-size:15px}
@@ -83,10 +79,21 @@ h1{font-size:min(12.6vw,70px);margin:18px 0}
 .work,.team{padding:52px 0}.work>p{font-size:16px}
 .editor,.roles{display:block;margin-top:30px}
 .toolbar{padding:0 12px;font-size:11px;gap:12px}.toolbar small{display:none}
-.viewport img{width:100%}.coord,.legend{font-size:10px;bottom:8px}
+.viewport canvas{width:100%}.coord,.legend{font-size:10px;bottom:8px}
 .panel{border:0;padding:12px 16px 20px}
 .tabs button{font-size:14px}
 .roles article{margin-top:24px}
 footer{flex-wrap:wrap;gap:16px}footer span{width:100%;order:3}
 }
-@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.sparks{display:none}.lights{transition:none}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.sparks{display:none}.viewport .exposure{transition:none}}
+.viewport canvas{grid-area:1/1;height:auto;min-width:0}
+.exposure{opacity:0;transition:opacity .6s}
+.lit .exposure{opacity:1}
+
+.viewport canvas{transform:translateY(var(--offset,0%))}
+.lower{--offset:9%;animation-delay:-3s}
+.middle{--offset:4.5%;animation-delay:-1.5s}
+@media(prefers-reduced-motion:no-preference){
+  .viewport canvas{animation-name:hover-layer;animation-duration:6s;animation-iteration-count:infinite;animation-timing-function:ease-in-out}
+  @keyframes hover-layer{50%{transform:translateY(calc(var(--offset,0%) - 1%))}}
+}
