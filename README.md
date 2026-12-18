@@ -1,0 +1,17 @@
+# InvEngine website
+
+Public marketing site for InvEngine and its proposed editor, Forge. Static HTML, CSS, vanilla JavaScript and local SVG. No build step.
+
+## Local preview
+
+Serve the repository root over HTTP, for example:
+
+    python -m http.server 8000
+
+Open `http://localhost:8000/`, or the `/invengine/` path if the site sits in a repository subfolder. All asset URLs are relative.
+
+## Deployment
+
+GitHub Pages serves from the `main` branch, repository root. Keep `index.html` at the root. Relative asset URLs work at `/invengine/` and at a future custom domain root.
+
+No CNAME is committed and no domain is assumed. When moving to a custom domain, add `CNAME` containing that domain, configure the Pages custom domain setting, and update DNS with the provider.

@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>InvEngine | Forge for game worlds</title>
+  <meta name="description" content="InvEngine is an early-stage concept for directing specialist AI agents to plan, review and verify changes in an editable game project.">
+  <meta name="theme-color" content="#111213">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="forge.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="InvEngine home">
+      <img src="favicon.svg" width="36" height="36" alt="">
+      <span>InvEngine</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#hero-title">Forge</a>
+      <a href="#workflow">Workflow</a>
+    </nav>
+    <p class="status"><span class="status-dot" aria-hidden="true"></span>Early development</p>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">InvEngine Forge</p>
+        <h1 id="hero-title">Invent worlds<span>.</span><br>Engineer possibilities<span>.</span></h1>
+        <p>We are building a game editor where you direct specialist AI agents, review each change and set the budget.</p>
+        <a class="cta" href="#forge">Explore Forge <span aria-hidden="true">→</span></a>
+      </div>
+      <figure class="hero-art">
+        <img src="scene.svg" width="720" height="720" alt="Exploded technical drawing of a game world tile: graphite layers above an amber core, topped by a wireframe stone arch and stepped path with a small amber light.">
+        <figcaption><span>Fig. 01</span> Scene assembly / Concept</figcaption>
+      </figure>
+    </section>
+
+    <section class="workflow" id="workflow" aria-labelledby="forge">
+      <p class="eyebrow">Proposed workflow</p>
+      <h2 id="forge">One lamp. Three steps.</h2>
+      <p class="workflow-intro">Try this interactive sketch of how Forge could work.</p>
+      <p class="request"><span class="mono-label">Request</span> Move a lamp one grid square to the right.</p>
+
+      <div class="stage-controls" role="group" aria-label="Workflow stages">
+        <button type="button" class="stage-button is-active" id="btn-direct" data-stage="direct" aria-pressed="true" aria-controls="panel-direct">Direct</button>
+        <button type="button" class="stage-button" id="btn-preview" data-stage="preview" aria-pressed="false" aria-controls="panel-preview">Preview</button>
+        <button type="button" class="stage-button" id="btn-verify" data-stage="verify" aria-pressed="false" aria-controls="panel-verify">Verify</button>
+      </div>
+
+      <figure class="grid-demo" data-state="direct">
+        <svg viewBox="0 0 220 140" role="img" aria-labelledby="grid-title grid-desc">
+          <title id="grid-title">Lamp placement grid</title>
+          <desc id="grid-desc">A five by three tile grid. The lamp starts in the fourth column of the middle row, with a dashed proposed position one square to the right.</desc>
+          <g fill="none" stroke="currentColor" stroke-width="1" opacity=".45">
+            <path d="M10 10H210M10 50H210M10 90H210M10 130H210M10 10V130M50 10V130M90 10V130M130 10V130M170 10V130M210 10V130"/>
+          </g>
+          <rect x="171" y="51" width="38" height="38" rx="2" fill="none" stroke="#ff883d" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <g data-lamp fill="none" stroke="#ff883d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M143 69h14l-3-9h-8zM150 69v8M145 79h10"/>
+          </g>
+        </svg>
+        <figcaption><span class="mono-label">Grid</span> Lamp position / Row 2, column 4 to 5</figcaption>
+      </figure>
+
+      <div class="stage-panels" aria-live="polite">
+        <section class="stage-panel is-active" id="panel-direct" data-panel="direct" aria-labelledby="btn-direct">
+          <h3>Direct</h3>
+          <p>Select the lamp and set a cost limit. Give the scene agent permission to move just that object.</p>
+        </section>
+        <section class="stage-panel" id="panel-preview" data-panel="preview" aria-labelledby="btn-preview">
+          <h3>Preview</h3>
+          <p>A scene agent proposes the lamp's new position. A reviewer checks neighboring objects, including the arch and path, before anything is applied.</p>
+        </section>
+        <section class="stage-panel" id="panel-verify" data-panel="verify" aria-labelledby="btn-verify">
+          <h3>Verify</h3>
+          <p>You decide. A test scene runs with the proposed move, and undo restores the starting position if you reject it.</p>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p><span class="status-dot" aria-hidden="true"></span>InvEngine Forge is in early development.</p>
+    <a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
