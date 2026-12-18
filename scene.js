@@ -69,6 +69,7 @@ for (const canvas of document.querySelectorAll('.viewport canvas')) {
     const y=18-i*6;
     slab(-17,17,y,y+6,0,i*3,'#67758a');
   }
+  if (!lit) continue;
   for(const x of [-23,23]) {
     pier(x,10,6,0,2);
     pier(x,10,4.7,2,12);
