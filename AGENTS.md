@@ -21,3 +21,7 @@ Below hero: one coherent interactive Forge workflow concept. Title it as a propo
 ## Implementation and checks
 
 Use semantic HTML, plain CSS, minimal vanilla JS and original local SVG files. Use system fonts. No trackers, external assets, libraries, frameworks, forms, analytics, remote scripts or build step. All asset URLs relative, work at /invengine/ and at a future domain root. No CNAME, no domain assumption. Add favicon, metadata, accessible names, contrast, reduced motion, and readable fallback without JavaScript. Use a pause control for continuous animation or stop after five seconds. Check 375, 768, 1440px for overflow and readability. Ensure all links and buttons work. Keep source organized. README should cover local preview, deployment from main root on Pages and future custom domain migration. Never include private details.
+
+## Published direction, revision 2
+
+The approved redesign supersedes the original page composition above. Use the cinematic threshold.png gateway as the full-width hero. Keep scene.svg as the interactive editor model with its two proposed lights. Preserve the Direct, Preview, Verify and Undo flow, visible concept labels, local assets and relative URLs. The artwork is illustrative and the checks are simulated. Do not claim the engine rendered the artwork. Test the root and project paths, including a 320px screen.

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="mark-title">
+  <title id="mark-title">InvEngine forged I mark</title>
+  <defs>
+    <linearGradient id="mark-fill" x1="8" y1="4" x2="38" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffb66a"/>
+      <stop offset=".5" stop-color="#ff883d"/>
+      <stop offset="1" stop-color="#ef7525"/>
+    </linearGradient>
+  </defs>
+  <path d="M12 4H42V12H33V36H42V40L38 44H6V36H15V12H6V8Z" fill="url(#mark-fill)"/>
+  <path d="M12 4H42V6.3H12Z" fill="#ffe2b6" opacity=".42"/>
+  <path d="M24 12H33V36H24Z" fill="#0b0c0e" opacity=".13"/>
+  <path d="M33 36H42V40L38 44H33Z" fill="#0b0c0e" opacity=".16"/>
+  <path d="M25.5 14.5H28.8L22.5 33.5H19.2Z" fill="#0b0c0d"/>
+  <path d="M25.5 14.5L19.2 33.5" fill="none" stroke="#ffd9a5" stroke-width="1" opacity=".8"/>
+</svg>

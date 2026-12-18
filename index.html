@@ -1,91 +1,65 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>InvEngine | Forge for game worlds</title>
-  <meta name="description" content="InvEngine is an early-stage concept for directing specialist AI agents to plan, review and verify changes in an editable game project.">
-  <meta name="theme-color" content="#111213">
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
-  <script src="forge.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InvEngine Forge — Invent worlds. Engineer possibilities.</title>
+<meta name="description" content="Explore the vision for InvEngine Forge, a game editor where you direct specialist AI agents and review their changes in one place.">
+<meta name="theme-color" content="#0c0d10">
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css"><script defer src="forge.js"></script>
 </head>
 <body id="top">
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="site-header">
-    <a class="brand" href="#top" aria-label="InvEngine home">
-      <img src="favicon.svg" width="36" height="36" alt="">
-      <span>InvEngine</span>
-    </a>
-    <nav aria-label="Primary">
-      <a href="#hero-title">Forge</a>
-      <a href="#workflow">Workflow</a>
-    </nav>
-    <p class="status"><span class="status-dot" aria-hidden="true"></span>Early development</p>
-  </header>
-
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">InvEngine Forge</p>
-        <h1 id="hero-title">Invent worlds<span>.</span><br>Engineer possibilities<span>.</span></h1>
-        <p>We are building a game editor where you direct specialist AI agents, review each change and set the budget.</p>
-        <a class="cta" href="#forge">Explore Forge <span aria-hidden="true">→</span></a>
-      </div>
-      <figure class="hero-art">
-        <img src="scene.svg" width="720" height="720" alt="Exploded technical drawing of a game world tile: graphite layers above an amber core, topped by a wireframe stone arch and stepped path with a small amber light.">
-        <figcaption><span>Fig. 01</span> Scene assembly / Concept</figcaption>
-      </figure>
-    </section>
-
-    <section class="workflow" id="workflow" aria-labelledby="forge">
-      <p class="eyebrow">Proposed workflow</p>
-      <h2 id="forge">One lamp. Three steps.</h2>
-      <p class="workflow-intro">Try this interactive sketch of how Forge could work.</p>
-      <p class="request"><span class="mono-label">Request</span> Move a lamp one grid square to the right.</p>
-
-      <div class="stage-controls" role="group" aria-label="Workflow stages">
-        <button type="button" class="stage-button is-active" id="btn-direct" data-stage="direct" aria-pressed="true" aria-controls="panel-direct">Direct</button>
-        <button type="button" class="stage-button" id="btn-preview" data-stage="preview" aria-pressed="false" aria-controls="panel-preview">Preview</button>
-        <button type="button" class="stage-button" id="btn-verify" data-stage="verify" aria-pressed="false" aria-controls="panel-verify">Verify</button>
-      </div>
-
-      <figure class="grid-demo" data-state="direct">
-        <svg viewBox="0 0 220 140" role="img" aria-labelledby="grid-title grid-desc">
-          <title id="grid-title">Lamp placement grid</title>
-          <desc id="grid-desc">A five by three tile grid. The lamp starts in the fourth column of the middle row, with a dashed proposed position one square to the right.</desc>
-          <g fill="none" stroke="currentColor" stroke-width="1" opacity=".45">
-            <path d="M10 10H210M10 50H210M10 90H210M10 130H210M10 10V130M50 10V130M90 10V130M130 10V130M170 10V130M210 10V130"/>
-          </g>
-          <rect x="171" y="51" width="38" height="38" rx="2" fill="none" stroke="#ff883d" stroke-width="1.5" stroke-dasharray="4 3"/>
-          <g data-lamp fill="none" stroke="#ff883d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M143 69h14l-3-9h-8zM150 69v8M145 79h10"/>
-          </g>
-        </svg>
-        <figcaption><span class="mono-label">Grid</span> Lamp position / Row 2, column 4 to 5</figcaption>
-      </figure>
-
-      <div class="stage-panels" aria-live="polite">
-        <section class="stage-panel is-active" id="panel-direct" data-panel="direct" aria-labelledby="btn-direct">
-          <h3>Direct</h3>
-          <p>Select the lamp and set a cost limit. Give the scene agent permission to move just that object.</p>
-        </section>
-        <section class="stage-panel" id="panel-preview" data-panel="preview" aria-labelledby="btn-preview">
-          <h3>Preview</h3>
-          <p>A scene agent proposes the lamp's new position. A reviewer checks neighboring objects, including the arch and path, before anything is applied.</p>
-        </section>
-        <section class="stage-panel" id="panel-verify" data-panel="verify" aria-labelledby="btn-verify">
-          <h3>Verify</h3>
-          <p>You decide. A test scene runs with the proposed move, and undo restores the starting position if you reject it.</p>
-        </section>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <p><span class="status-dot" aria-hidden="true"></span>InvEngine Forge is in early development.</p>
-    <a href="#top">Back to top</a>
-  </footer>
-</body>
-</html>
+<a href="#workflow" class="skip">Skip to walkthrough</a>
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="assets/mark.svg" width="37" height="37" alt="">InvEngine</a>
+<nav><a href="#workflow">Forge</a><a href="#team">The team</a></nav>
+<span class="status"><i></i>Early development</span>
+</div></header>
+<main>
+<section class="hero">
+<img class="land" src="threshold.png" alt="A glowing circular gateway above a mountain pass, with the cliffs unfolding into an amber wireframe." fetchpriority="high">
+<div class="sparks" aria-hidden="true"></div>
+<div class="wrap pitch">
+<div class="label">InvEngine Forge</div>
+<h1>Invent worlds<span>.</span><br>Engineer<br>possibilities<span>.</span></h1>
+<p>Direct a team of AI specialists from one game editor. Set the budget, inspect the work and decide what goes into your world.</p>
+<a href="#workflow" class="cta">Explore Forge <b>↘</b></a>
+</div>
+<div class="wrap footnote"><span>01 &nbsp; / &nbsp; The Threshold</span>Concept art</div>
+</section>
+<section class="wrap work" id="workflow">
+<div class="label">Interactive concept</div>
+<h2>Take the director’s seat.</h2>
+<p>Try a scene change in this simulated Forge workspace. No live agents or credits are involved.</p>
+<div class="editor">
+<div class="toolbar"><strong><img width="22" height="22" src="assets/mark.svg" alt=""> Forge</strong><span>Worlds &nbsp; / &nbsp; The Threshold</span><small>Scene preview</small></div>
+<div class="viewport">
+<img src="scene.svg" alt="Layered terrain model showing the stone gate and two lanterns on its approach.">
+<div class="lights" aria-hidden="true"></div>
+<span class="coord">+ &nbsp; Isometric</span><span class="legend">Original</span>
+</div>
+<div class="panel">
+<div class="tabs" role="group" aria-label="Workflow stage">
+<button aria-pressed="true">Direct</button><button aria-pressed="false">Preview</button><button aria-pressed="false">Verify</button>
+</div>
+<blockquote>“Light the path to the gate. Keep the stairs and stonework as they are.”</blockquote>
+<div aria-live="polite" id="result">
+<h3>Set the boundaries</h3>
+<p>Only the lighting layer can change. The scene agent will place two guide lights and a second agent will check the route.</p>
+</div>
+<div class="meter"><span>Example budget</span><strong>$0.20 max</strong></div>
+<button class="cta" id="advance">Preview changes <b>→</b></button>
+</div>
+</div>
+<noscript>This illustration shows the original scene. Enable JavaScript to preview two guide lights, review the checks and undo the change.</noscript>
+</section>
+<section id="team" class="wrap team">
+<div class="label">The Forge team</div><h2>One brief, three specialists.</h2>
+<div class="roles">
+<article><small>01 / Direction</small><h3>Coordinator</h3><p>Turns your request into a plan. Assigns each agent a piece of the scene and a share of the budget.</p></article>
+<article><small>02 / Creation</small><h3>Scene artist</h3><p>Works inside the boundaries you set. Shows you the proposed changes alongside your original scene.</p></article>
+<article><small>03 / Review</small><h3>Playtester</h3><p>Checks the result against your brief. In this example, the player still needs a clear path to the gate.</p></article>
+</div>
+</section></main>
+<footer class="wrap"><a class="brand" href="#top"><img src="assets/mark.svg" width="28" height="28" alt="">InvEngine</a><span>Forge is in early development.</span><a href="#top">Back to top ↑</a></footer>
+</body></html>
