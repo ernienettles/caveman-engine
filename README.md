@@ -15,3 +15,7 @@ Open `http://localhost:8000/`, or the `/invengine/` path if the site sits in a r
 GitHub Pages serves from the `main` branch, repository root. Keep `index.html` at the root. Relative asset URLs work at `/invengine/` and at a future custom domain root.
 
 No CNAME is committed and no domain is assumed. When moving to a custom domain, add `CNAME` containing that domain, configure the Pages custom domain setting, and update DNS with the provider.
+
+## Approved Caveman Engine logo
+
+The [circuit hand SVG](favicon.svg) is the master artwork. Use the [transparent 4096 × 4096 PNG](assets/caveman-4096.png) for applications that require a raster image.
