@@ -10,7 +10,7 @@ A solo game creator wants the control of an editor with a coordinated team of sp
 
 Build a polished single-page site with a distinctive technical illustration. Large widescreen layout and intentional phone layout. Max width around 1260px. Charcoal-black canvas, warm ivory headings, readable grey secondary type, hot amber (#ff883d) details. Crisp lines, restrained industrial typography, small monospaced instrument labels. Generous space. No card grid, blobs, stock art, emoji, rainbow gradients, generic robot or fake application screenshot.
 
-Header and footer use the ochre handprint with a spark cut into the palm. Keep the Caveman Engine wordmark and the headline “From cave walls to living worlds.” Link to the Cave Art interactive walkthrough. Preserve the budget, clear simulated states and keyboard controls.
+Header and footer use the ochre hand formed by three nested circuit traces. Keep the Caveman Engine wordmark and the headline “From cave walls to living worlds.” Link to the Cave Art interactive walkthrough. Preserve the budget, clear simulated states and keyboard controls.
 
 ## Implementation and checks
 
@@ -18,5 +18,5 @@ Use semantic HTML, plain CSS, minimal vanilla JS and original local SVG files. U
 
 ## Published direction, revision 2
 
-The approved redesign supersedes the original page composition above. Use the cinematic threshold.png gateway as the full-width hero. Use scene.js for the floating stone layers and add two lit lamp posts in Preview. Use the ochre handprint in favicon.svg throughout. Preserve the Direct, Preview, Verify and Undo flow, visible concept labels, local assets and relative URLs. The artwork is illustrative and the checks are simulated. Do not claim the engine rendered the artwork. Test the root and project paths, including a 320px screen.
+The approved redesign supersedes the original page composition above. Use the cinematic threshold.png gateway as the full-width hero. Use scene.js for the floating stone layers and add two lit lamp posts in Preview. Use the circuit hand in favicon.svg throughout. Preserve the Direct, Preview, Verify and Undo flow, visible concept labels, local assets and relative URLs. The artwork is illustrative and the checks are simulated. Do not claim the engine rendered the artwork. Test the root and project paths, including a 320px screen.
 When CSS, JS or the favicon changes, update its index.html version query to the first ten lowercase SHA-256 digits of the new file. Test the bare Pages URL with a returning browser.
