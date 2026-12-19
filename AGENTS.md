@@ -14,9 +14,11 @@ Header and footer use the ochre hand formed by three nested circuit traces. Keep
 
 ## Implementation and checks
 
-Use semantic HTML, plain CSS, minimal vanilla JS and original local SVG files. Use system fonts. No trackers, external assets, libraries, frameworks, forms, analytics, remote scripts or build step. All asset URLs relative, work at /invengine/ and at a future domain root. No CNAME, no domain assumption. Add favicon, metadata, accessible names, contrast, reduced motion, and readable fallback without JavaScript. Use a pause control for continuous animation or stop after five seconds. Check 375, 768, 1440px for overflow and readability. Ensure all links and buttons work. Keep source organized. README should cover local preview, deployment from main root on Pages and future custom domain migration. Never include private details.
+Use semantic HTML, plain CSS, minimal vanilla JS and original local SVG files. Use system fonts. No trackers, external assets, libraries, frameworks, forms, analytics, remote scripts or build step. All asset URLs relative, work at a repository project path and at a future domain root. No CNAME, no domain assumption. Add favicon, metadata, accessible names, contrast, reduced motion, and readable fallback without JavaScript. Use a pause control for continuous animation or stop after five seconds. Check 375, 768, 1440px for overflow and readability. Ensure all links and buttons work. Keep source organized. README should cover local preview, deployment from main root on Pages and future custom domain migration. Never include private details.
 
 ## Published direction, revision 2
 
 The approved redesign supersedes the original page composition above. Use the cinematic threshold.png gateway as the full-width hero. Use scene.js for the floating stone layers and add two lit lamp posts in Preview. Ernie approved the circuit hand in favicon.svg. Keep its shape, spacing and color unchanged unless he requests a revision. Use it throughout the site. Preserve the Direct, Preview, Verify and Undo flow, visible concept labels, local assets and relative URLs. The artwork is illustrative and the checks are simulated. Do not claim the engine rendered the artwork. Test the root and project paths, including a 320px screen.
 When CSS, JS or the favicon changes, update its index.html version query to the first ten lowercase SHA-256 digits of the new file. Test the bare Pages URL with a returning browser.
+
+For engine production and review work, load [the workflow and owner assignments](workflow.md).
